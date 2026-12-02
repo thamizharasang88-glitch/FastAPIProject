@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Databases & Logs
+*.db
+*.sqlite3
+*.log
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
